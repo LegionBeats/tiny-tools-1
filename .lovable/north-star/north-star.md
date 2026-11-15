@@ -2,7 +2,7 @@
 
 # North star
 
-Creators and small businesses get ready-to-use marketing assets that grow their audience.
+Music artists and producers get marketing help that grows their audience.
 
 ## Metric
 
