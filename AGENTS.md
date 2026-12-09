@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep image conversion in the self-contained ImageConverter tool, using browser canvas only in event handlers; images must not be uploaded for basic conversion.
+- Fetch direct image URLs in the browser with omitted credentials and bounded downloads; explain blocked-host fallback rather than proxying arbitrary URLs through the server.

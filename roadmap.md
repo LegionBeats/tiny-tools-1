@@ -1,2 +1,2 @@
 # Current tasks
-No open implementation tasks. WebP-to-PNG conversion, download, validation, transparency, and desktop/mobile layout verified. Extra formats and background removal were discussed only, not added.
+No open tasks. Three-format conversion, all six downloads, transparency/white backgrounds, drag-and-drop, browsing, controlled permitted/blocked image links, and mobile layout verified.
