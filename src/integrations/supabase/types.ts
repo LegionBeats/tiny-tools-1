@@ -27,6 +27,7 @@ export type Database = {
           slug: string
           theme: string
         }
+        ComputedFields: never
         Insert: {
           about?: string
           company?: string
@@ -67,6 +68,7 @@ export type Database = {
           updated_at: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           affiliate_url?: string | null
           category: string
