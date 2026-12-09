@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep image conversion in the self-contained ImageConverter tool, using browser canvas only in event handlers; images must not be uploaded for basic conversion.

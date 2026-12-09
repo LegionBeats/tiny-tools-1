@@ -4,6 +4,7 @@ import { LinkedInProfileCardTool } from "./tools/LinkedInProfileCard";
 import { FindMyEmailTool } from "./tools/FindMyEmailTool";
 import { GmailSearchBuilder } from "./tools/GmailSearchBuilder";
 import { FaviconGrabber } from "./tools/FaviconGrabber";
+import { ImageConverter } from "./tools/ImageConverter";
 import { PreSaveCaptions } from "./tools/PreSaveCaptions";
 import { ExternalToolCard } from "./tools/ExternalToolCard";
 import { SiteNav, SiteFooterNav } from "./SiteNav";
@@ -28,6 +29,7 @@ const tools = [
   { id: "artist-audit", Component: ArtistAudit },
   { id: "favicon-grabber", Component: FaviconGrabber },
   { id: "presave-captions", Component: PreSaveCaptions },
+  { id: "image-converter", Component: ImageConverter },
 ];
 
 export function MarketingToolsPage() {
@@ -50,10 +52,13 @@ export function MarketingToolsPage() {
           </p>
         </header>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 lg:grid-rows-4 lg:grid-flow-col gap-10 items-start">
-          {tools.map(({ id, Component }) => (
-            <Component key={id} />
-          ))}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+          <div className="space-y-10 min-w-0">
+            {tools.slice(0, 4).map(({ id, Component }) => <Component key={id} />)}
+          </div>
+          <div className="space-y-10 min-w-0">
+            {tools.slice(4).map(({ id, Component }) => <Component key={id} />)}
+          </div>
         </div>
 
         <SiteFooterNav />
