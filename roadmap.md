@@ -1,2 +1,2 @@
 # Current tasks
-No open tasks. Three-format conversion, all six downloads, transparency/white backgrounds, drag-and-drop, browsing, controlled permitted/blocked image links, and mobile layout verified.
+No open tasks. Image resizer, contact card maker and smart link shortcuts are built and checked in the browser.

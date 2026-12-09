@@ -5,6 +5,9 @@ import { FindMyEmailTool } from "./tools/FindMyEmailTool";
 import { GmailSearchBuilder } from "./tools/GmailSearchBuilder";
 import { FaviconGrabber } from "./tools/FaviconGrabber";
 import { ImageConverter } from "./tools/ImageConverter";
+import { ImageResizer } from "./tools/ImageResizer";
+import { VCardGenerator } from "./tools/VCardGenerator";
+import { SmartLinks } from "./tools/SmartLinks";
 import { PreSaveCaptions } from "./tools/PreSaveCaptions";
 import { ExternalToolCard } from "./tools/ExternalToolCard";
 import { SiteNav, SiteFooterNav } from "./SiteNav";
@@ -20,17 +23,24 @@ function RoastMyBeatCard() {
   );
 }
 
+// Tools before this id fill the left column on wide screens; it starts the right one.
+const SECOND_COLUMN_STARTS_AT = "gmail-search-builder";
+
 const tools = [
   { id: "sms-optin", Component: SmsOptInTool },
   { id: "find-my-email", Component: FindMyEmailTool },
   { id: "linkedin-profile-card", Component: LinkedInProfileCardTool },
+  { id: "smart-links", Component: SmartLinks },
+  { id: "vcard-generator", Component: VCardGenerator },
   { id: "gmail-search-builder", Component: GmailSearchBuilder },
   { id: "roast-my-beat", Component: RoastMyBeatCard },
   { id: "artist-audit", Component: ArtistAudit },
   { id: "favicon-grabber", Component: FaviconGrabber },
   { id: "presave-captions", Component: PreSaveCaptions },
   { id: "image-converter", Component: ImageConverter },
+  { id: "image-resizer", Component: ImageResizer },
 ];
+const split = tools.findIndex((tool) => tool.id === SECOND_COLUMN_STARTS_AT);
 
 export function MarketingToolsPage() {
   return (
@@ -54,10 +64,10 @@ export function MarketingToolsPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
           <div className="space-y-10 min-w-0">
-            {tools.slice(0, 4).map(({ id, Component }) => <Component key={id} />)}
+            {tools.slice(0, split).map(({ id, Component }) => <Component key={id} />)}
           </div>
           <div className="space-y-10 min-w-0">
-            {tools.slice(4).map(({ id, Component }) => <Component key={id} />)}
+            {tools.slice(split).map(({ id, Component }) => <Component key={id} />)}
           </div>
         </div>
 

@@ -30,7 +30,7 @@ export function validateDimensions(width: number, height: number): string | null
     : null;
 }
 
-async function decodeImage(file: Blob): Promise<HTMLImageElement> {
+export async function decodeImage(file: Blob): Promise<HTMLImageElement> {
   const url = URL.createObjectURL(file);
   try {
     const image = new Image();

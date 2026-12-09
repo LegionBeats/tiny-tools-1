@@ -1,19 +1,11 @@
 const IDEAS: { name: string; url?: string; description?: string }[] = [
   {
-    name: "vCard generator",
-    url: "https://linke.ro/tools/vcard-generator",
-  },
-  {
     name: "Link-in-bio checklist (or apply the checklist idea to something else)",
     url: "https://linke.ro/tools/link-in-bio-checklist",
   },
   {
     name: "Pricing table generator (fill in plans, get HTML code)",
     url: "https://linke.ro/tools/pricing-table-generator",
-  },
-  {
-    name: "Image compressor & resizer",
-    description: "Drop a JPG, PNG, or WebP and get a smaller file while keeping as much quality as possible. Aim for an upload-size limit, choose a square (1:1), landscape (16:9), or portrait (4:5), or enter an exact width and height. Preview cropping or padding without stretching—useful for profile photos and oddly shaped logo spaces such as GoHighLevel.",
   },
 ];
 

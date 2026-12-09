@@ -116,7 +116,7 @@ export function SmsOptInTool() {
               value={formatPhoneDisplay(digits, country.dial)}
               onChange={handlePhoneChange}
               className={[
-                "neu-inset-sm rounded-2xl px-4 py-3 flex-1 bg-transparent outline-none text-[#3D4852] text-base placeholder:text-[#9AA3B2] focus:ring-2",
+                "neu-inset-sm rounded-2xl px-4 py-3 flex-1 min-w-0 bg-transparent outline-none text-[#3D4852] text-base placeholder:text-[#9AA3B2] focus:ring-2",
                 showPhoneError
                   ? "ring-2 ring-red-500 focus:ring-red-500"
                   : "focus:ring-[#6C63FF]",
